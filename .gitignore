@@ -1,0 +1,29 @@
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+gen/
+.idea_modules/
+
+### Java / Build ###
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+### Compilação ###
+bin/
+build/
+
+### Log ###
+*.log
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### VS Code ###
+.vscode/
